@@ -70,9 +70,40 @@ body{
     color: #7f9c31;
     cursor: grab;
     transition: all 0.3s ease;
-
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
 }
 
 .card:hover{
     transform: scale(1.05);
+}
+
+.card.dragging{
+    opacity: 0.5;
+}
+
+.card-text{
+    overflow-wrap: anywhere;
+}
+
+.delete-task{
+    background: none;
+    border: none;
+    color: #7f9c31;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0 4px;
+}
+
+.delete-task:hover{
+    color: #e2e8f0;
+}
+
+.tasks.drag-over{
+    outline: 2px dashed #498fad;
+    outline-offset: 2px;
+    border-radius: 4px;
 }
